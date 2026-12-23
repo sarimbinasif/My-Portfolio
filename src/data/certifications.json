@@ -1,0 +1,8 @@
+[
+  { "title": "Create and Manage Automated Processes Using Power Automate", "issuer": "Microsoft Learn", "date": "May 2026", "imageSrc": "certifications/serverIcon.png" },
+  { "title": "Docker Course for Absolute Beginners", "issuer": "KodeKloud", "date": "October 2025", "imageSrc": "certifications/serverIcon.png" },
+  { "title": "Spring Boot 3, Spring 6 and Hibernate for Beginners", "issuer": "Udemy", "date": "January 2025", "imageSrc": "certifications/serverIcon.png" },
+  { "title": "Google Data Analytics", "date": "July 2024", "imageSrc": "certifications/cursorIcon.png" },
+  { "title": "Meta Front-End Development", "date": "January 2024", "imageSrc": "certifications/uiIcon.png" },
+  { "title": "Python Programming", "date": "January 2023", "imageSrc": "certifications/cursorIcon.png" }
+]

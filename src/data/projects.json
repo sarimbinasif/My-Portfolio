@@ -1,50 +1,100 @@
 [
-    {
-      "title": "TodoList-contextApi",
-      "imageSrc": "projects/todolist.png",
-      "description": "Simple todolist where you can add/update/delete and  check items.",
-      "skills": ["React", "tailwindCSS"],
-      "demo": "https://capable-concha-a89f17.netlify.app/",
-      "source": "https://github.com/sarimbinasif/TodoList-contextApi"
-    },
-    {
-      "title": "Snake-Game",
-      "imageSrc": "projects/snakegame.png",
-      "description": "Snake game with some soundeffects and high-score is stored in local storage",
-      "skills": ["html", "css", "JS"],
-      "demo": "https://wonderful-parfait-7a9a90.netlify.app/",
-      "source": "https://github.com/sarimbinasif/Snake-game"
-    },
-    {
-      "title": "Password-Generator",
-      "imageSrc": "projects/passwordgenerator.png",
-      "description": "A customizable password generator with options to set length, include numbers/characters, and copy to clipboard.",
-      "skills": ["React", "tailwindCSS"],
-      "demo": "https://creative-sfogliatella-6b2c0b.netlify.app/",
-      "source": "https://github.com/sarimbinasif/Password-Generator"
-    },
-    {
-      "title": "React-router-dom",
-      "imageSrc": "projects/reactrouterProject.png",
-      "description": "Simple UI to understand basic functionality of react-router-dom",
-      "skills": ["React", "tailwindCSS"],
-      "demo": "https://beamish-boba-3aa65c.netlify.app/",
-      "source": "https://github.com/sarimbinasif/React-Router"
-    },
-    {
-      "title": "TinDog UI clone",
-      "imageSrc": "projects/tindogProject.png",
-      "description": "TingDog UI clone to understand Bootstrap features.",
-      "skills": ["html", "css", "Bootstrap"],
-      "demo": "https://sarimbinasif.github.io/Tindog-Website/",
-      "source": "https://github.com/sarimbinasif/Tindog-Website"
-    },
-    {
-      "title": "Drum-Game",
-      "imageSrc": "projects/drumgameProject.png",
-      "description": "Simple Drum game, press/click buttons to play sounds",
-      "skills": ["html", "css", "JS"],
-      "demo": "https://sarimbinasif.github.io/Drum-Game/",
-      "source": "https://github.com/sarimbinasif/Drum-Game"
-    }
-  ]
+  {
+    "title": "Email Assistant",
+    "description": "AI-powered email assistant, available as a Chrome extension and a web app, that generates context-aware replies using the Gemini API.",
+    "skills": [
+      "Spring Boot",
+      "React",
+      "Gemini API",
+      "Chrome Extension"
+    ]
+  },
+  {
+    "title": "Contact Manager",
+    "description": "Web application to store, search, filter and organize contacts, with email-based account verification and OAuth 2.0 login via Google and GitHub.",
+    "skills": [
+      "Spring Boot",
+      "Thymeleaf",
+      "MySQL",
+      "OAuth 2.0"
+    ]
+  },
+  {
+    "title": "Chat App",
+    "description": "Real-time chat application with instant messaging over bidirectional WebSocket connections.",
+    "skills": [
+      "Spring Boot",
+      "WebSockets",
+      "Thymeleaf"
+    ]
+  },
+  {
+    "title": "TodoList-contextApi",
+    "imageSrc": "projects/todolist.png",
+    "description": "Simple todolist where you can add/update/delete and  check items.",
+    "skills": [
+      "React",
+      "tailwindCSS"
+    ],
+    "demo": "https://capable-concha-a89f17.netlify.app/",
+    "source": "https://github.com/sarimbinasif/TodoList-contextApi"
+  },
+  {
+    "title": "Snake-Game",
+    "imageSrc": "projects/snakegame.png",
+    "description": "Snake game with some soundeffects and high-score is stored in local storage",
+    "skills": [
+      "html",
+      "css",
+      "JS"
+    ],
+    "demo": "https://wonderful-parfait-7a9a90.netlify.app/",
+    "source": "https://github.com/sarimbinasif/Snake-game"
+  },
+  {
+    "title": "Password-Generator",
+    "imageSrc": "projects/passwordgenerator.png",
+    "description": "A customizable password generator with options to set length, include numbers/characters, and copy to clipboard.",
+    "skills": [
+      "React",
+      "tailwindCSS"
+    ],
+    "demo": "https://creative-sfogliatella-6b2c0b.netlify.app/",
+    "source": "https://github.com/sarimbinasif/Password-Generator"
+  },
+  {
+    "title": "React-router-dom",
+    "imageSrc": "projects/reactrouterProject.png",
+    "description": "Simple UI to understand basic functionality of react-router-dom",
+    "skills": [
+      "React",
+      "tailwindCSS"
+    ],
+    "demo": "https://beamish-boba-3aa65c.netlify.app/",
+    "source": "https://github.com/sarimbinasif/React-Router"
+  },
+  {
+    "title": "TinDog UI clone",
+    "imageSrc": "projects/tindogProject.png",
+    "description": "TinDog UI clone to understand Bootstrap features.",
+    "skills": [
+      "html",
+      "css",
+      "Bootstrap"
+    ],
+    "demo": "https://sarimbinasif.github.io/Tindog-Website/",
+    "source": "https://github.com/sarimbinasif/Tindog-Website"
+  },
+  {
+    "title": "Drum-Game",
+    "imageSrc": "projects/drumgameProject.png",
+    "description": "Simple Drum game, press/click buttons to play sounds",
+    "skills": [
+      "html",
+      "css",
+      "JS"
+    ],
+    "demo": "https://sarimbinasif.github.io/Drum-Game/",
+    "source": "https://github.com/sarimbinasif/Drum-Game"
+  }
+]

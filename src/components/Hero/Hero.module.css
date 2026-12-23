@@ -112,3 +112,25 @@
     align-items: center;
   }
 }
+
+@media screen and (max-width: 480px) {
+  .container {
+    margin-left: 6%;
+    margin-right: 6%;
+  }
+
+  .title {
+    font-size: 44px;
+    margin: 20px 0;
+  }
+
+  .description {
+    font-size: 20px;
+    margin-bottom: 28px;
+  }
+
+  .contactBtn {
+    font-size: 20px;
+    padding: 12px 22px;
+  }
+}

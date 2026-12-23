@@ -1,6 +1,7 @@
 import styles from "./App.module.css"
 import { Navbar } from "./components/Navbar/Navbar"
 import {Hero} from "./components/Hero/Hero"
+import {Experience} from "./components/Experience/Experience"
 import {Certifications} from "./components/Certifications/Certifications"
 
 import {SE} from "./components/SE/SE"
@@ -16,9 +17,10 @@ function App() {
 
     <Navbar/>
     <Hero/>
-    <Certifications/>
+    <Experience/>
     <SE/>
     <Projects/>
+    <Certifications/>
     <Contact/>
   </div>
 }

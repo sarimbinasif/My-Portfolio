@@ -6,11 +6,13 @@ export const ProjectCard = ({ project }) => {
   const { title, imageSrc, description, skills = [], demo, source } = project;
   return (
     <div className={styles.container}>
-      <img
-        src={getImageUrl(imageSrc)}
-        alt={`Image of ${title}`}
-        className={styles.image}
-      />
+      {imageSrc && (
+        <img
+          src={getImageUrl(imageSrc)}
+          alt={`Image of ${title}`}
+          className={styles.image}
+        />
+      )}
       <h3 className={styles.title}>{title}</h3>
       <p className={styles.description}>{description}</p>
       <ul className={styles.skills}>
@@ -23,12 +25,16 @@ export const ProjectCard = ({ project }) => {
         })}
       </ul>
       <div className={styles.links}>
-        <a href={demo} className={styles.link}>
-          Demo
-        </a>
-        <a href={source} className={styles.link}>
-          Source
-        </a>
+        {demo && (
+          <a href={demo} className={styles.link}>
+            Demo
+          </a>
+        )}
+        {source && (
+          <a href={source} className={styles.link}>
+            Source
+          </a>
+        )}
       </div>
     </div>
   );
@@ -37,10 +43,10 @@ export const ProjectCard = ({ project }) => {
 ProjectCard.propTypes = {
   project: PropTypes.shape({
     title: PropTypes.string.isRequired,
-    imageSrc: PropTypes.string.isRequired,
+    imageSrc: PropTypes.string,
     description: PropTypes.string.isRequired,
     skills: PropTypes.arrayOf(PropTypes.string),
-    demo: PropTypes.string.isRequired,
-    source: PropTypes.string.isRequired,
+    demo: PropTypes.string,
+    source: PropTypes.string,
   }).isRequired,
 };

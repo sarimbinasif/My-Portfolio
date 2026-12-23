@@ -9,16 +9,16 @@ export const SE = () => {
             <h2  className={styles.title}>Skills & Education</h2>
             <div  className={styles.content}>
                 <div  className={styles.skills}>
-                    {
-                        skills.map((skill, id) => {
-                            return <div key={id}  className={styles.skill}>
-                                <div  className={styles.skillImageContainer}>
-                                    <img src={getImageUrl(skill.imageSrc)} alt="skill.title"></img>
-                                </div>
-                                <p>{skill.title}</p>
-                            </div>
-                        })
-                    }
+                    {skills.map(({ category, items }) => (
+                        <div key={category}>
+                            <h3>{category}</h3>
+                            <ul className={styles.skillList}>
+                                {items.map((item) => (
+                                    <li key={item} className={styles.skill}>{item}</li>
+                                ))}
+                            </ul>
+                        </div>
+                    ))}
                 </div>
                 <ul  className={styles.history}>
                     {

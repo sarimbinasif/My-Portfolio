@@ -1,51 +1,9 @@
 [
-
-    {
-      "title": "Springboot",
-      "imageSrc": "skills/springboot.png"
-    },
-    {
-      "title": "Postman",
-      "imageSrc": "skills/postman.png"
-    },
-    {
-      "title": "React",
-      "imageSrc": "skills/react.png"
-    },
-    {
-      "title": "Node",
-      "imageSrc": "skills/node.png"
-    },
-    {
-      "title": "MySql",
-      "imageSrc": "skills/mySql.png"
-    },
-    {
-      "title": "MongoDB",
-      "imageSrc": "skills/mongodb.png"
-    },
-    {
-      "title": "JS",
-      "imageSrc": "skills/javaScriptImage.png"
-    },
-    {
-      "title": "C++",
-      "imageSrc": "skills/cppImage.png"
-    },
-    {
-      "title": "Python",
-      "imageSrc": "skills/pythonImage.png"
-    },
-    {
-      "title": "C",
-      "imageSrc": "skills/cImage.png"
-    },
-    {
-      "title": "Git",
-      "imageSrc": "skills/gitImage.png"
-    },
-    {
-      "title": "Github",
-      "imageSrc": "skills/githubImage.png"
-    }
-  ]
+  { "category": "Languages", "items": ["Java", "SQL", "Python", "JavaScript", "C/C++"] },
+  { "category": "Frameworks", "items": ["Spring Boot", "Quarkus", "Hibernate", "Thymeleaf", "React", "Node.js", "Bootstrap"] },
+  { "category": "Architecture & APIs", "items": ["Microservices", "Monolithic", "REST", "WebSockets", "OAuth 2.0"] },
+  { "category": "Databases", "items": ["PostgreSQL", "MySQL", "MongoDB"] },
+  { "category": "Cloud & DevOps", "items": ["AWS (EC2, VPC, RDS, SNS)", "Terraform", "Docker", "Netlify", "Vercel"] },
+  { "category": "Logging", "items": ["Elastic"] },
+  { "category": "Tools", "items": ["Git", "GitHub", "GitLab", "IntelliJ IDEA", "VS Code", "DBeaver", "Insomnia", "Postman", "Playwright", "Jira", "Taiga"] }
+]
