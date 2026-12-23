@@ -7,11 +7,11 @@
     "startDate": "June 2026",
     "endDate": "Present",
     "highlights": [
-      "Develop and maintain backend services for a major commercial bank as part of Teresol's vendor-side team.",
-      "Build RESTful APIs using Java, Spring Boot and Quarkus, and test requests and responses in Insomnia.",
-      "Write and optimize SQL queries with indexing, filtering and complex joins, debugging in DBeaver.",
-      "Use Elastic for application logging.",
-      "Collaborate on shared codebases through GitLab and track sprint tasks and issues in Taiga."
+      "Developed and maintained backend services for a major commercial bank as part of Teresol's vendor-side team.",
+      "Built RESTful APIs using Java, Spring Boot and Quarkus, and tested requests and responses in Insomnia.",
+      "Wrote and optimized SQL queries with indexing, filtering and complex joins, debugging in DBeaver.",
+      "Used Elastic for application logging.",
+      "Collaborated on shared codebases through GitLab and tracked sprint tasks and issues in Taiga."
     ]
   }
 ]
